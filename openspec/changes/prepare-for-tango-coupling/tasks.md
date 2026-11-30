@@ -25,7 +25,7 @@ Each item is a separate pull request. Owners are agreed in `design.md`.
 - [ ] 3.2 Brine and network conditions per milestone year.
 - [ ] 3.3 Output contract: units, signs and indexing.
 - [ ] 3.4 Validity of the HT-BTES library when temperatures change.
-- [ ] 3.5 Hand-off of the revORC mode decision to TANGO.
+- [ ] 3.5 revORC mode per hour in the results, for TANGO's plant model.
 - [ ] 3.6 Docstrings with units and ranges on the library interface.
 
 ## 4. Nice to have

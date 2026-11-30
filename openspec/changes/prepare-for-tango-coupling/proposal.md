@@ -2,7 +2,7 @@
 
 ## Why
 
-In FlexGEO, TANGO (task T4.5) couples the subsurface, the surface plant and the economics of geothermal systems. This model is the district-heating side of that picture: given the brine a doublet delivers and the network's temperatures and demand, it decides each hour how the heat is used (direct use, revORC in ORC or heat-pump mode, HT-BTES storage, boiler), and which capacities to build over the years. TANGO will decide the revORC's operating mode hour by hour, informed by this model's dispatch, so the two models need to exchange data in both directions.
+In FlexGEO, TANGO (task T4.5) couples the subsurface, the surface plant and the economics of geothermal systems. This model is the district-heating side of that picture: given the brine a doublet delivers and the network's temperatures and demand, it decides each hour how the heat is used (direct use, revORC in ORC or heat-pump mode, HT-BTES storage, boiler), and which capacities to build over the years. We assume this model keeps deciding the dispatch, including the revORC's mode each hour; TANGO passes in brine and network conditions and uses the dispatch to drive its subsurface and plant models, so the two models exchange data in both directions.
 
 The model is open source on GitHub, documented in its README and user guide, and runs: with the synthetic example data and the free HiGHS solver, the base case (N1) solves in about a second. A few things make it hard to call from another program, and a few would give TANGO results it cannot use:
 
