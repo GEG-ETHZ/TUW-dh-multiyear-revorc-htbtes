@@ -42,8 +42,8 @@ Mandatory, requested (your decision how):
 9. Brine conditions per milestone year, and network temperatures per milestone year.
 10. A documented output contract: units, signs and indexing of the results TANGO reads.
 11. When the HT-BTES library stays valid if TANGO changes the brine or network temperatures.
-12. How TANGO takes over the revORC's ORC/heat-pump decision.
-13. Docstrings with units and ranges on the functions of the library interface (5).
+12. The revORC's mode (ORC or heat pump) per hour in the results, for TANGO's plant model.
+13. Docstrings with units and ranges, and type hints, on the functions of the library interface (5).
 
 Nice to have: type hints throughout, validity bounds outside the pickles, HT-BTES solve time with HiGHS, removing legacy scenarios and diagnostic settings, milestone years read from the data.
 

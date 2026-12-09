@@ -36,7 +36,7 @@ TANGO couples the revORC through NTUA's RevORCHP-SM package. If this model keeps
 
 ### D5: A library interface comes after agreement
 
-A clean interface (build a case, solve, read results as data) is the largest change and shapes how TANGO calls the model, so we draft it only after we agree on it and on the requested items 8 to 12.
+A clean interface (build a case, solve, read results as data) is the largest change and shapes how TANGO calls the model, so we draft it only after we agree on it and on the requested items 8 to 13.
 
 ## Who does what
 
