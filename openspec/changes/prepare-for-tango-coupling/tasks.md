@@ -4,7 +4,7 @@ Each item is a separate pull request. Owners are agreed in `design.md`.
 
 ## 0. Agreement
 
-- [ ] 0.1 Go through this proposal and the open questions in `design.md` with the author; record the answers and who does each item.
+- [x] 0.1 Go through this proposal and the open questions in `design.md` with the author; record the answers and who does each item.
 
 ## 1. Drafted (mandatory, proposed)
 
