@@ -25,8 +25,9 @@ Open an issue on GitHub with:
        SCENARIO=N4 BTES_DESIGN_N=150 BTES_LIB_SUFFIX=_vfa BTES_TEMP_RULE=1 BTES_FLOW_CONTINUOUS=1 BTES_TIGHT_M=65 GRB_TIME_LIMIT=60 python run_rd.py
 
    and check that the run folder is written completely (`results_rd.xlsx`, dispatch CSVs, plots).
-5. Add yourself to `AUTHORS.md`, describe the change in `changelog.md`.
-6. Push the branch and open a pull request against `main`.
+5. Add yourself to `AUTHORS.md`.
+6. Push the branch and open a pull request against `main`. Its title says what changed: the
+   GitHub release lists what changed, from the merged pull requests' titles.
 
 ## Style
 

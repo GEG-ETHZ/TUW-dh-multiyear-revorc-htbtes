@@ -184,7 +184,8 @@ ask a question or report a problem.
 
 ## What's new
 
-See changes made in recent versions in the [changelog](changelog.md).
+The [releases](https://github.com/GEG-ETHZ/TUW-dh-multiyear-revorc-htbtes/releases) list what changed,
+from the merged pull requests' titles.
 
 ## Citing
 
